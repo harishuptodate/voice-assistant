@@ -1,0 +1,19 @@
+{
+	"scripts": {
+		"dev": "next dev",
+		"build": "next build",
+		"start": "next start"
+	},
+	"dependencies": {
+		"@livekit/protocol": "latest",
+		"@types/react": "^19.2.2",
+		"dotenv": "^17.2.3",
+		"livekit-client": "^2.15.14",
+		"next": "^16.0.1",
+		"react": "^19.2.0"
+	},
+	"devDependencies": {
+		"@types/node": "^24.9.2",
+		"typescript": "5.9.3"
+	}
+}

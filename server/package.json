@@ -1,0 +1,22 @@
+{
+  "name": "va-server",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch index.ts",
+    "start": "node --enable-source-maps dist/index.js",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "livekit-server-sdk": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "tsx": "^4.17.0",
+    "typescript": "^5.6.3"
+  }
+}

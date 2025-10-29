@@ -1,0 +1,22 @@
+{
+	"name": "va-bot",
+	"type": "module",
+	"scripts": {
+		"dev": "tsx watch bot.ts",
+		"start": "node --enable-source-maps dist/bot.js",
+		"build": "tsc"
+	},
+	"dependencies": {
+		"@deepgram/sdk": "latest",
+		"@google/generative-ai": "latest",
+		"@livekit/protocol": "latest",
+		"@livekit/rtc-node": "latest",
+		"livekit-server-sdk": "latest",
+		"dotenv": "latest"
+	},
+	"devDependencies": {
+		"@types/node": "^24.9.2",
+		"tsx": "^4.17.0",
+		"typescript": "^5.6.3"
+	}
+}
